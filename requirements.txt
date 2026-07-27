@@ -1,0 +1,7 @@
+pycryptodome
+pillow
+joblib
+nltk
+scikit-learn
+pandas
+numpy
