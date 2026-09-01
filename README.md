@@ -56,7 +56,7 @@ An optional **spam detection** module (`ml/`) was added as a bonus feature to cl
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/rsa-chat-messenger.git
+git clone https://github.com/Mo5o0o/rsa-chat-messenger.git
 cd rsa-chat-messenger
 pip install -r requirements.txt
 ```
